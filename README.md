@@ -19,7 +19,7 @@ A list of awesome AI-ISP works.
 - Learning to See in the Dark. [[CVPR 2018]](https://openaccess.thecvf.com/content_cvpr_2018/papers/Chen_Learning_to_See_CVPR_2018_paper.pdf) [[code]](https://github.com/cchen156/Learning-to-See-in-the-Dark)
 - Dnf: Decouple and feedback network for seeing in the dark. [[CVPR 2023]](https://openaccess.thecvf.com/content/CVPR2023/papers/Jin_DNF_Decouple_and_Feedback_Network_for_Seeing_in_the_Dark_CVPR_2023_paper.pdf) [[code]](https://github.com/Srameo/DNF)
 - Learning to See in the Extremely Dark. [[ICCV 2025]](https://arxiv.org/pdf/2506.21132) [[code]](https://github.com/JianghaiSCU/SIED)
-- Modular Neural Image Signal Processing. [[paper]](https://arxiv.org/pdf/2512.08564)
+- Modular Neural Image Signal Processing. [[SIGGRAPH ASIA 2026]](https://arxiv.org/pdf/2512.08564)
 - Learned Lightweight Smartphone ISP with Unpaired Data. [[CVPRW 2025]](https://arxiv.org/pdf/2505.10420) [[code]](https://github.com/AndreiiArhire/Learned-Lightweight-Smartphone-ISP-with-Unpaired-Data)
 ## Dataset
 - CycleISP: Real Image Restoration via Improved Data Synthesis. [[CVPR2020 Oral]](https://arxiv.org/abs/2003.07761) [[code]](https://github.com/swz30/CycleISP)
