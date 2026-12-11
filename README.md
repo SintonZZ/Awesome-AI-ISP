@@ -99,6 +99,7 @@ A list of awesome AI-ISP works.
   - **Retinexformer**: One-stage Retinex-based Transformer for Low-light Image Enhancement. [[ICCV 2023]](https://openaccess.thecvf.com/content/ICCV2023/papers/Cai_Retinexformer_One-stage_Retinex-based_Transformer_for_Low-light_Image_Enhancement_ICCV_2023_paper.pdf) [[code]](https://github.com/caiyuanhao1998/Retinexformer)
   - **HVI**: A New Color Space for Low-light Image Enhancement. [[CVPR 2025]](https://arxiv.org/abs/2502.20272) [[code]](https://github.com/Fediory/HVI-CIDNet)
   - Hardware-aware Low Light Image Enhancement on Edge. [[CVPR Workshops 2026]](https://openaccess.thecvf.com/content/CVPR2026W/WiCV/papers/Vajrala_Hardware-Aware_Low_Light_Image_Enhancement_on_Edge_CVPRW_2026_paper.pdf)
+  - Controllable Optimizable Gamma Correction as Efficient Image Luminance Adapter. [[BMVA 2026]](https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00511.pdf)
 
 ## AWB
 - Dataset
