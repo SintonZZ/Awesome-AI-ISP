@@ -35,7 +35,7 @@ A list of awesome AI-ISP works.
   - (**SplitterNet**) Real-World Mobile Image Denoising Dataset with Efficient Baselines. [[CVPR 2024]](https://openaccess.thecvf.com/content/CVPR2024/papers/Flepp_Real-World_Mobile_Image_Denoising_Dataset_with_Efficient_Baselines_CVPR_2024_paper.pdf) [[code]](https://github.com/rflepp/SplitterNet-Efficient-Mobile-Denoising-Models-CVPR2024)
   - **TinyLUT**: Tiny Look-Up Table for Efficient Image Restoration at the Edge. [[NeurIPS 2024]](http://proceedings.neurips.cc/paper_files/paper/2024/file/9b01c4a7d3fc49875dad3c13848bcd9e-Paper-Conference.pdf) [[code]](https://github.com/Jonas-KD/TinyLUT)
   - Real Image Denoising with Knowledge Distillation for **High-Performance Mobile NPUs**. [[paper]](https://arxiv.org/html/2605.03680v1) [[code]](https://github.com/ABrain-One/NN-Dataset)
-  - Efficient **Real-Time** Raw-to-Raw Denoising for Extreme Low-Light Ultra HD Video on Mobile Devices. [[CVPR 2026]](https://openaccess.thecvf.com/content/CVPR2026/papers/Pochimireddy_Efficient_Real-Time_Raw-to-Raw_Denoising_for_Extreme_Low-Light_Ultra_HD_Video_CVPR_2026_paper.pdf)
+  - YOND: Practical Blind Raw Image Denoising Free From Camera-Specific Data Dependency. [[TPAMI 2026]](https://arxiv.org/html/2506.03645v2) [[code]](https://github.com/fenghansen/YOND_public)
 - Noise Modeling
   - (**ELD**) Physics-based Noise Modeling for Extreme Low-light Photography. [[TPAMI 2021]](https://arxiv.org/pdf/2108.02158.pdf) [[code]](https://github.com/Vandermode/ELD)
   - (**SFRN**) Rethinking Noise Synthesis and Modeling in Raw Denoising. [[ICCV 2021]](https://openaccess.thecvf.com/content/ICCV2021/papers/Zhang_Rethinking_Noise_Synthesis_and_Modeling_in_Raw_Denoising_ICCV_2021_paper.pdf)  [[code]](https://github.com/zhangyi-3/Noise-Synthesis)
@@ -48,7 +48,6 @@ A list of awesome AI-ISP works.
   - Noise Modeling in One Hour: Minimizing Preparation Efforts for Self-supervised Low-Light RAW Image Denoising. [[CVPR 2025]](https://arxiv.org/pdf/2505.00045) [[code]](https://github.com/SonyResearch/raw_image_denoising)
   - (**PNNP**) Learning Physics-Informed Noise Models from Dark Frames for Low-Light Raw Image Denoising. [[TPAMI 2026]](https://arxiv.org/abs/2310.09126) [[code]](https://github.com/fenghansen/PNNP/tree/main)
   - **2-Shots in the Dark**: Low-Light Denoising with Minimal Data Acquisition. [[CVPR 2026]](https://arxiv.org/pdf/2512.03245) [[code]](https://github.com/IVRL/2-Shots-in-the-Dark)
-  - YOND: Practical Blind Raw Image Denoising Free From Camera-Specific Data Dependency. [[TPAMI 2026]](https://arxiv.org/html/2506.03645v2) [[code]](https://github.com/fenghansen/YOND_public)
 - Dateset-related
   - Unprocessing Images for Learned Raw Denoising. [[CVPR 2019]](https://openaccess.thecvf.com/content_CVPR_2019/papers/Brooks_Unprocessing_Images_for_Learned_Raw_Denoising_CVPR_2019_paper.pdf) [[code]](https://github.com/timothybrooks/unprocessing)
   - Learning Raw Image Denoising with Bayer Pattern Unification and Bayer Preserving Augmentation. [[CVPR 2019]](https://openaccess.thecvf.com/content_CVPRW_2019/papers/NTIRE/Liu_Learning_Raw_Image_Denoising_With_Bayer_Pattern_Unification_and_Bayer_CVPRW_2019_paper.pdf) [[code]](https://github.com/Jiaming-Liu/BayerUnifyAug)
@@ -66,6 +65,7 @@ A list of awesome AI-ISP works.
 - (**ShiftNet**) A Simple Baseline for Video Restoration with Grouped Spatial-temporal Shift. [[CVPR 2023]](https://openaccess.thecvf.com/content/CVPR2023/papers/Li_A_Simple_Baseline_for_Video_Restoration_With_Grouped_Spatial-Temporal_Shift_CVPR_2023_paper.pdf) [[code]](https://github.com/dasongli1/Shift-Net)
 - (**BRVE**) Binarized Low-light Raw Video Enhancement. [[CVPR 2024]](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Binarized_Low-light_Raw_Video_Enhancement_CVPR_2024_paper.pdf) [[code]](https://github.com/zhanggengchen/BRVE)
 - **Rvideformer**: Efficient raw video denoising transformer with a larger benchmark dataset. [[TCSVT 2025]](https://arxiv.org/abs/2305.00767) [[code]](https://github.com/cao-cong/RViDeformer)
+- Efficient **Real-Time** Raw-to-Raw Denoising for Extreme Low-Light Ultra HD Video on Mobile Devices. [[CVPR 2026]](https://openaccess.thecvf.com/content/CVPR2026/papers/Pochimireddy_Efficient_Real-Time_Raw-to-Raw_Denoising_for_Extreme_Low-Light_Ultra_HD_Video_CVPR_2026_paper.pdf)
 
 ## HDR
 - Deep high dynamic range imaging of dynamic scenes. [[SIGGRAPH 2017]](https://people.engr.tamu.edu/nimak/Data/SIGGRAPH17_HDR_LoRes.pdf) [[code]](https://github.com/TH3CHARLie/deep-high-dynamic-range)
